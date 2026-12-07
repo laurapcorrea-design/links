@@ -25,12 +25,12 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .wrap{max-width:460px;margin:0 auto;min-height:100vh;position:relative}
 
 /* HERO */
-.hero{position:relative;height:min(34vh,290px);min-height:240px;background:url(img/hero.jpg?v=3) 50% 30%/cover no-repeat}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,43,51,0) 20%,rgba(15,43,51,.6) 62%,var(--ink) 100%)}
+.hero{position:relative;height:min(34vh,290px);min-height:240px;background:url(img/hero.jpg?v=3) 50% 38%/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,43,51,0) 72%,var(--ink) 100%)}
 .lang{position:absolute;top:16px;right:16px;z-index:3;display:flex;border:1px solid rgba(255,255,255,.5);border-radius:99px;overflow:hidden;backdrop-filter:blur(8px);background:rgba(15,43,51,.25)}
 .lang button{padding:6px 12px;font-size:11px;font-weight:500;letter-spacing:.12em}
 .lang button[aria-pressed=true]{background:#fff;color:var(--ink)}
-.id{position:absolute;left:20px;right:20px;bottom:12px;z-index:2}
+.id{position:relative;padding:4px 24px 0}
 .kicker{font-size:10px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--soft)}
 h1{font-weight:300;font-style:italic;font-size:34px;line-height:1;letter-spacing:-.01em;margin:6px 0 6px}
 .tag{font-size:13px;line-height:1.4;color:#e3f0f2;max-width:330px}
@@ -88,12 +88,12 @@ footer{text-align:center;font-size:11px;color:var(--soft);padding:10px 0 30px;le
       <button type="button" data-l="pt" aria-pressed="true">PT</button>
       <button type="button" data-l="en" aria-pressed="false">EN</button>
     </div>
-    <div class="id">
-      <div class="kicker">Memories · Insights · Travels</div>
-      <h1>Laura Corrêa</h1>
-      <p class="tag" data-pt="Viagens com custo real: quanto custa, como chegar e o que vale a pena. Rumo ao Canadá 🇨🇦" data-en="Travel with real costs: what it costs, how to get there and what's worth it. Heading to Canada 🇨🇦"></p>
-    </div>
   </header>
+  <div class="id">
+    <div class="kicker">Memories · Insights · Travels</div>
+    <h1>Laura Corrêa</h1>
+    <p class="tag" data-pt="Viagens com custo real: quanto custa, como chegar e o que vale a pena. Rumo ao Canadá 🇨🇦" data-en="Travel with real costs: what it costs, how to get there and what's worth it. Heading to Canada 🇨🇦"></p>
+  </div>
 
   <main>
     <a class="btn pri" href="https://www.youtube.com/@bylauracorrea?sub_confirmation=1" target="_blank" rel="noopener">
@@ -103,9 +103,9 @@ footer{text-align:center;font-size:11px;color:var(--soft);padding:10px 0 30px;le
     </a>
 
     <div class="sec" data-pt="Vídeo novo" data-en="New video"></div>
-    <a class="vid" href="https://www.youtube.com/watch?v=hIH4uuX4400" target="_blank" rel="noopener">
-      <div class="th" style="background-image:url(https://i.ytimg.com/vi/hIH4uuX4400/hqdefault.jpg)"><span data-pt="NOVO" data-en="NEW"></span></div>
-      <div class="tt"><b>Niagara Falls at Christmas: Fireworks, Lights &amp; What to Do</b><small data-pt="13 min · fogos, luzes e o que fazer" data-en="13 min · fireworks, lights & what to do"></small></div>
+    <a class="vid" href="https://www.youtube.com/watch?v=vWkpPgVNqU8" target="_blank" rel="noopener">
+      <div class="th" style="background-image:url(https://i.ytimg.com/vi/vWkpPgVNqU8/hqdefault.jpg)"><span data-pt="NOVO" data-en="NEW"></span></div>
+      <div class="tt"><b>Toronto Santa Claus Parade + a CA$27 hockey game | VLOG</b><small data-pt="8 min · parada de Natal + jogo de hóquei" data-en="8 min · Christmas parade + hockey game"></small></div>
     </a>
 
     <div class="sec" data-pt="Guias e curadorias" data-en="Guides"></div>
